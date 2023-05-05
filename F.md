@@ -14,3 +14,15 @@
 |10.|You want only one type of chocolate to dispense or diffrent types of chocolates?|wsense the e want diffrent types of chocolates to dispense.|Function|
 |11.|Machine should sense the chocolates?|yes.|Function|
 |12.|Should the machine made up of of non-toxin material?|Yes,it should be made up of non-toxin materials.|Objective|
+
+
+## 1.2 Basic Survey and requirements
+|SI.No|Observation from surveys|Requirements|
+|---|------|------|
+|1.|Weight of the machine|It should be lightweight and esaily transportable|
+|2.|cost|It should be of average cost|
+|3.|Materials to built the machine|should be lightweight and non hazardous to health|
+|4.|No of chocolates dispensed at a time|one chocolate should be dispensed at a time|
+|5.|No of operations|Should process fine for 8 to 9 operation|
+|6.|No of coin taken|At a time only coin should be generation into the machine| 
+
