@@ -6,11 +6,11 @@
 * radius : 0.16 cm
 
 ## Density of steel rod : 7850 kg/m^3
-                     ## : 7.85g/cm^3
+                      | : 7.85g/cm^3|
 
 ## Volume of rod : pi*r^2*h
- Volume=3.142*(0.16)*15
-       =1.20cm^3
+ |Volume=3.142*(0.16)*15|
+       |=1.20cm^3|
 
 ## Mass of steel rod=Volume of rod*Density of rod
  mass=1.20*7.85
