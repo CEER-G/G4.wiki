@@ -1,3 +1,10 @@
+#3D Model
+# 5.1 Side view
+![image](https://github.com/CEER-G/G4/assets/131331992/13625e21-c826-4951-a5d3-1efd8dd1d1e8)
+# 5.2 Front view
+# 5.3 Helical spring mechanism
+![image](https://github.com/CEER-G/G4/assets/131331992/3c202343-e647-4ee6-8884-c4b2fb5773a2)
+
 # Flow chart
 ![Screenshot (15)](https://github.com/CEER-G/G4/assets/131331956/09bdf318-4dbd-4784-b2ae-cd380794018f)
 # Circuit Design
